@@ -1,0 +1,53 @@
+Product_ID,Product_Name,Category,Stockable,Base_Cost,List_Price,Delivery_Cost_Pct,Active,Launch_Date
+1,Laptop - Version 1,Electronics,1,18292.33,36436.29,0.0,1,2019-12-01
+2,Laptop - Version 2,Electronics,1,3044.76,6628.9,0.0,1,2019-07-01
+3,Laptop - Version 3,Electronics,1,9348.11,21560.05,0.0,1,2020-03-01
+4,Laptop - Version 4,Electronics,1,6193.12,11179.83,0.0,1,2019-10-01
+5,Desktop - Version 1,Electronics,1,16721.62,35854.7,0.0,1,2020-12-01
+6,Desktop - Version 2,Electronics,1,19300.19,34255.34,0.0,1,2018-09-01
+7,Mobile - Version 1,Electronics,1,5636.52,13320.36,0.0,1,2018-05-01
+8,Mobile - Version 2,Electronics,1,2302.91,5353.45,0.0,1,2018-04-01
+9,Tablet - Version 1,Electronics,1,14365.11,21194.77,0.0,1,2020-09-01
+10,Tablet - Version 2,Electronics,1,5510.97,9338.3,0.0,1,2018-05-01
+11,Tablet - Version 3,Electronics,1,14393.11,25680.22,0.0,1,2020-09-01
+12,Tablet - Version 4,Electronics,1,18432.21,43476.09,0.0,1,2019-12-01
+13,Accessories - Version 1,Electronics,1,6631.55,10531.71,0.0,1,2019-08-01
+14,Accessories - Version 2,Electronics,1,8037.02,15942.68,0.0,1,2018-09-01
+15,Servers - Version 1,Hardware,1,14415.99,27910.75,0.0,1,2018-05-01
+16,Servers - Version 2,Hardware,1,16555.21,34513.16,0.0,1,2018-03-01
+17,Servers - Version 3,Hardware,1,16716.94,39281.46,0.0,1,2018-09-01
+18,Servers - Version 4,Hardware,1,9237.5,21548.57,0.0,1,2019-11-01
+19,Networking - Version 1,Hardware,1,4549.43,8240.19,0.0,1,2019-01-01
+20,Networking - Version 2,Hardware,1,10386.85,24775.6,0.0,1,2020-05-01
+21,Storage - Version 1,Hardware,1,8546.48,20254.43,0.0,1,2020-01-01
+22,Storage - Version 2,Hardware,1,17009.08,31784.75,0.0,1,2020-01-01
+23,Storage - Version 3,Hardware,1,1752.93,2586.2,0.0,1,2018-05-01
+24,Peripherals - Version 1,Hardware,1,15373.35,35561.1,0.0,1,2020-05-01
+25,Peripherals - Version 2,Hardware,1,14933.24,32212.2,0.0,1,2020-01-01
+26,Peripherals - Version 3,Hardware,1,5960.07,9566.18,0.0,1,2018-03-01
+27,Peripherals - Version 4,Hardware,1,6582.54,10579.64,0.0,1,2018-01-01
+28,ERP - Version 1,Software,0,8126.01,12299.18,0.4343,1,2019-06-01
+29,ERP - Version 2,Software,0,15787.89,30315.33,0.4704,1,2019-12-01
+30,ERP - Version 3,Software,0,11877.35,27040.62,0.3807,1,2020-07-01
+31,CRM - Version 1,Software,0,16016.36,32663.15,0.461,1,2020-06-01
+32,CRM - Version 2,Software,0,12919.38,30754.1,0.4216,1,2019-11-01
+33,CRM - Version 3,Software,0,3183.54,6769.47,0.4095,1,2018-08-01
+34,CRM - Version 4,Software,0,18343.72,31146.89,0.4047,1,2018-05-01
+35,Analytics - Version 1,Software,0,4220.86,9820.2,0.3984,1,2018-02-01
+36,Analytics - Version 2,Software,0,12984.91,22690.0,0.3418,1,2020-11-01
+37,Cloud Services - Version 1,Software,0,11439.37,21278.6,0.417,1,2020-06-01
+38,Cloud Services - Version 2,Software,0,14406.85,22763.79,0.4393,1,2018-03-01
+39,Cloud Services - Version 3,Software,0,17674.88,33851.56,0.4946,1,2018-10-01
+40,Cloud Services - Version 4,Software,0,5641.21,12533.58,0.369,1,2019-06-01
+41,Consulting - Version 1,Services,0,11651.23,22538.42,0.3712,1,2019-02-01
+42,Consulting - Version 2,Services,0,3881.85,6715.98,0.3643,1,2019-09-01
+43,Support - Version 1,Services,0,13116.16,19434.98,0.4747,1,2020-01-01
+44,Support - Version 2,Services,0,6622.24,14609.99,0.4497,1,2018-04-01
+45,Support - Version 3,Services,0,5372.96,9512.68,0.3969,1,2019-12-01
+46,Support - Version 4,Services,0,8324.9,15505.42,0.4495,1,2019-11-01
+47,Training - Version 1,Services,0,14696.97,33732.58,0.4023,1,2020-12-01
+48,Training - Version 2,Services,0,3482.68,6433.95,0.4065,1,2020-09-01
+49,Training - Version 3,Services,0,15142.0,23958.94,0.4128,1,2018-07-01
+50,Training - Version 4,Services,0,3150.28,6096.85,0.3466,1,2018-04-01
+51,Implementation - Version 1,Services,0,14063.39,30787.18,0.3997,1,2020-04-01
+52,Implementation - Version 2,Services,0,11436.47,22722.45,0.4491,1,2018-12-01

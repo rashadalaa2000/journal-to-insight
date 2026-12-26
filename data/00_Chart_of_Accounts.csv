@@ -1,0 +1,33 @@
+Account_Code,Account_Name,Account_Type,Normal_Balance,Statement
+1000,Cash,Asset,Debit,BS
+1100,Accounts Receivable,Asset,Debit,BS
+1150,VAT Receivable (Input),Asset,Debit,BS
+1200,Inventory,Asset,Debit,BS
+1300,Prepaid Expenses,Asset,Debit,BS
+1400,PP&E - Gross,Asset,Debit,BS
+1450,Accumulated Depreciation,Asset,Credit,BS
+1500,Intangible Assets,Asset,Debit,BS
+1600,Goodwill,Asset,Debit,BS
+1700,Long-Term Receivables,Asset,Debit,BS
+2000,Accounts Payable,Liability,Credit,BS
+2100,Accrued Payroll,Liability,Credit,BS
+2150,Accrued Expenses,Liability,Credit,BS
+2200,Current Tax Payable,Liability,Credit,BS
+2250,VAT Payable (Output),Liability,Credit,BS
+2300,Short-Term Debt,Liability,Credit,BS
+2400,Long-Term Debt,Liability,Credit,BS
+2500,Deferred Tax Liability,Liability,Credit,BS
+3000,Share Capital,Equity,Credit,BS
+3100,Retained Earnings,Equity,Credit,BS
+4000,Sales Revenue,Revenue,Credit,IS
+5000,Cost of Goods Sold,Expense,Debit,IS
+5100,Salaries Expense,Expense,Debit,IS
+5200,Rent Expense,Expense,Debit,IS
+5300,Utilities Expense,Expense,Debit,IS
+5400,Marketing Expense,Expense,Debit,IS
+5500,Depreciation Expense,Expense,Debit,IS
+5600,Maintenance Expense,Expense,Debit,IS
+5700,Other Operating Expense,Expense,Debit,IS
+5800,Interest Expense,Expense,Debit,IS
+5900,Tax Expense,Expense,Debit,IS
+6000,Other Income,Revenue,Credit,IS
